@@ -1,0 +1,17 @@
+{
+  "name": "llm-eval-kit",
+  "version": "0.1.0",
+  "description": "Tiny eval harness for LLM apps: golden cases, graders, concurrency and regression reports vs. a baseline",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
