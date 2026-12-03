@@ -5,6 +5,15 @@
 A tiny, dependency-free **eval harness for LLM apps**: run golden cases against your prompt/agent, grade them, and see
 exactly what regressed before you ship a prompt or model change.
 
+## Install
+
+```bash
+npm i github:forjoa/llm-eval-kit
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import { all, compare, formatReport, includesAll, llmJudge, runEval } from "llm-eval-kit";
 
