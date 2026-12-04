@@ -11,8 +11,8 @@ exactly what regressed before you ship a prompt or model change.
 npm i github:forjoa/llm-eval-kit
 ```
 
-Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
-directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+Ships compiled ESM with type declarations (`dist/`), so it works in plain Node 18+ as well as Vite, Next.js,
+Expo/Metro and Bun. No install scripts run. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
 
 ```ts
 import { all, compare, formatReport, includesAll, llmJudge, runEval } from "llm-eval-kit";
